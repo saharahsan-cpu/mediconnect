@@ -1,0 +1,342 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #fff7f4;
+    color: #481629;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+
+header {
+    background-color: #fff7f4;
+    border-bottom: 1px solid #9d5b6d;
+    padding: 15px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.05;
+}
+
+.logo-symbol {
+    font-size: 42px;
+}
+
+nav a {
+    color: #641b36;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: 30px auto;
+}
+
+
+.doctor-top {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.doctor-photo {
+    width: 39%;
+    height: 365px;
+    object-fit: cover;
+    background-color: #f6dddd;
+    border-radius: 15px;
+}
+
+.doctor-information {
+    flex: 1;
+}
+
+.doctor-information h1 {
+    color: #681b37;
+    font-size: 46px;
+    margin: 0 0 8px;
+}
+
+.specialty {
+    font-size: 27px;
+    margin: 0;
+}
+
+.heading-line {
+    height: 2px;
+    background-color: #c18a98;
+    margin: 20px 0;
+}
+
+.qualification-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.qualification-list li {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.round-icon {
+    display: inline-block;
+    width: 34px;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    background-color: #f8dfe0;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+
+
+.location-box {
+    background-color: #fbe0df;
+    border-radius: 16px;
+    padding: 22px 28px;
+    display: flex;
+    gap: 30px;
+    margin: 22px 0;
+}
+
+.location-box > div {
+    flex: 1;
+}
+
+.location-box > div + div {
+    border-left: 2px solid #c18a98;
+    padding-left: 30px;
+}
+
+.location-box h2 {
+    color: #641b36;
+    font-size: 26px;
+}
+
+.location-box h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.location-box p {
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+.location-box ul {
+    padding-left: 22px;
+    line-height: 1.6;
+}
+
+
+
+.section-heading {
+    color: #641b36;
+    font-size: 26px;
+    margin-top: 0;
+}
+
+.fee-and-experience {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.detail-box {
+    flex: 1;
+    background-color: #fbe0df;
+    border-radius: 15px;
+    text-align: center;
+    padding: 18px;
+}
+
+.detail-box h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.detail-box strong {
+    font-size: 29px;
+}
+
+
+.two-columns {
+    display: flex;
+    gap: 28px;
+    margin-top: 22px;
+}
+
+.column {
+    flex: 1;
+}
+
+.column + .column {
+    border-left: 2px solid #c18a98;
+    padding-left: 28px;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 16px;
+}
+
+th {
+    color: white;
+    background-color: #681b37;
+    padding: 10px;
+}
+
+td {
+    border: 1px solid #d6aab2;
+    padding: 9px;
+}
+
+.notice {
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+
+.service-list {
+    list-style: none;
+    padding: 0;
+}
+
+.service-list li {
+    font-size: 17px;
+    margin: 9px 0;
+}
+
+.service-list li:before {
+    content: "✓";
+    color: white;
+    background-color: #963653;
+    border-radius: 50%;
+    padding: 1px 5px;
+    margin-right: 9px;
+}
+
+
+.feedback {
+    border-top: 1px solid #c18a98;
+    border-bottom: 1px solid #c18a98;
+    padding: 18px 0;
+    margin: 22px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.rating {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+
+
+.button {
+    display: inline-block;
+    background-color: #681b37;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 25px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #8a2b4b;
+}
+
+.register-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 22px;
+}
+
+
+
+footer {
+    background-color: #681b37;
+    color: #fff4f1;
+    text-align: center;
+    padding: 25px;
+    font-style: italic;
+    font-size: 18px;
+    margin-top: 35px;
+}
+
+
+@media (max-width: 750px) {
+
+    header,
+    .doctor-top,
+    .location-box,
+    .fee-and-experience,
+    .two-columns,
+    .feedback {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 0 5px;
+    }
+
+    .doctor-photo {
+        width: 100%;
+        height: 300px;
+    }
+
+    .doctor-information h1 {
+        font-size: 35px;
+    }
+
+    .specialty {
+        font-size: 22px;
+    }
+
+    .location-box > div + div,
+    .column + .column {
+        border-left: none;
+        padding-left: 0;
+    }
+}
